@@ -1,2 +1,1 @@
-Repository baru dari PC lokal
-Belajar reset dan revert
+belajar git ignore
